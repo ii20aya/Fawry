@@ -1,0 +1,14 @@
+D:\QuantumCarFactory_CSharp\QuantumCarFactory_CSharp\bin\Debug\net8.0\QuantumCarFactory.exe
+D:\QuantumCarFactory_CSharp\QuantumCarFactory_CSharp\bin\Debug\net8.0\QuantumCarFactory.deps.json
+D:\QuantumCarFactory_CSharp\QuantumCarFactory_CSharp\bin\Debug\net8.0\QuantumCarFactory.runtimeconfig.json
+D:\QuantumCarFactory_CSharp\QuantumCarFactory_CSharp\bin\Debug\net8.0\QuantumCarFactory.dll
+D:\QuantumCarFactory_CSharp\QuantumCarFactory_CSharp\bin\Debug\net8.0\QuantumCarFactory.pdb
+D:\QuantumCarFactory_CSharp\QuantumCarFactory_CSharp\obj\Debug\net8.0\QuantumCarFactory.GeneratedMSBuildEditorConfig.editorconfig
+D:\QuantumCarFactory_CSharp\QuantumCarFactory_CSharp\obj\Debug\net8.0\QuantumCarFactory.AssemblyInfoInputs.cache
+D:\QuantumCarFactory_CSharp\QuantumCarFactory_CSharp\obj\Debug\net8.0\QuantumCarFactory.AssemblyInfo.cs
+D:\QuantumCarFactory_CSharp\QuantumCarFactory_CSharp\obj\Debug\net8.0\QuantumCarFactory.csproj.CoreCompileInputs.cache
+D:\QuantumCarFactory_CSharp\QuantumCarFactory_CSharp\obj\Debug\net8.0\QuantumCarFactory.dll
+D:\QuantumCarFactory_CSharp\QuantumCarFactory_CSharp\obj\Debug\net8.0\refint\QuantumCarFactory.dll
+D:\QuantumCarFactory_CSharp\QuantumCarFactory_CSharp\obj\Debug\net8.0\QuantumCarFactory.pdb
+D:\QuantumCarFactory_CSharp\QuantumCarFactory_CSharp\obj\Debug\net8.0\QuantumCarFactory.genruntimeconfig.cache
+D:\QuantumCarFactory_CSharp\QuantumCarFactory_CSharp\obj\Debug\net8.0\ref\QuantumCarFactory.dll
